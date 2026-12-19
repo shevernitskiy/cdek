@@ -11,12 +11,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": [
-    "./src/**/*",
-    "./mod.ts",
-    "./run.ts",
-    "./tests/**/*",
-    "./scripts/**/*",
-    "./examples/**/*"
-  ]
+  "include": ["./src/**/*", "./mod.ts", "./run.ts", "./tests/**/*", "./scripts/**/*", "./examples/**/*"]
 }

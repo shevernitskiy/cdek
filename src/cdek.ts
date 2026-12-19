@@ -17,7 +17,7 @@ export class Cdek extends EventEmitter<ApiWebhook.EventMap> {
    */
   webhookHandler(): (request: Request) => Promise<Response> {
     return async (request: Request) => {
-      const data = await request.json() as ApiWebhook.UpdateBase;
+      const data = (await request.json()) as ApiWebhook.UpdateBase;
 
       switch (data.type) {
         case "ORDER_STATUS":
@@ -380,9 +380,7 @@ export class Cdek extends EventEmitter<ApiWebhook.EventMap> {
   }
 
   /** Получение списка ПВЗ внутри прямоугольника координат */
-  getPickupPointsByPolygons(
-    params: ApiRequest.GetPickupPointsByPolygons,
-  ): Promise<ApiResponse.GetPickupPoints[]> {
+  getPickupPointsByPolygons(params: ApiRequest.GetPickupPointsByPolygons): Promise<ApiResponse.GetPickupPoints[]> {
     return this.rest.get<ApiResponse.GetPickupPoints[]>({
       url: "/deliverypoints/byPolygons",
       query: params,
@@ -428,9 +426,7 @@ export class Cdek extends EventEmitter<ApiWebhook.EventMap> {
   }
 
   /** Таможенный калькулятор (расчет пошлин) */
-  calculatorCustoms(
-    params: ApiRequest.CalculatorCustoms,
-  ): Promise<ApiResponse.CalculatorCustoms> {
+  calculatorCustoms(params: ApiRequest.CalculatorCustoms): Promise<ApiResponse.CalculatorCustoms> {
     return this.rest.post<ApiResponse.CalculatorCustoms>({
       url: "/calculator/customs",
       payload: params,

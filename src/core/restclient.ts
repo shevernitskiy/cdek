@@ -35,9 +35,9 @@ export class RestClient {
         "Content-Type": "application/x-www-form-urlencoded",
       },
       body: new URLSearchParams({
-        "grant_type": this.grant_type,
-        "client_id": this.account,
-        "client_secret": this.password,
+        grant_type: this.grant_type,
+        client_id: this.account,
+        client_secret: this.password,
       }),
     });
 
@@ -71,7 +71,7 @@ export class RestClient {
         if (res.headers.get("Content-Type") === "application/json") {
           throw new ApiError(await res.json(), `${res.status} ${res.statusText}, ${res.url}`);
         } else {
-          throw new HttpError("HttpError\n" + await res.text());
+          throw new HttpError("HttpError\n" + (await res.text()));
         }
       }
 
@@ -97,7 +97,7 @@ export class RestClient {
       const res = await fetch(target, {
         method: "GET",
         headers: {
-          "Authorization": `Bearer ${this.token?.access_token}`,
+          Authorization: `Bearer ${this.token?.access_token}`,
         },
       });
 
@@ -105,7 +105,7 @@ export class RestClient {
         if (res.headers.get("Content-Type") === "application/json") {
           throw new ApiError(await res.json(), `${res.status} ${res.statusText}, ${res.url}`);
         } else {
-          throw new HttpError("HttpError\n" + await res.text());
+          throw new HttpError("HttpError\n" + (await res.text()));
         }
       } else {
         return res.body as ReadableStream<Uint8Array>;

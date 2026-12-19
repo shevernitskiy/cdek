@@ -712,14 +712,7 @@ export type GetFinishedOrders = {
     link: string;
     /** Статус подготовки фото документов */
     status?:
-      | "CREATED"
-      | "READY_FOR_EXECUTION"
-      | "IN_PROGRESS"
-      | "DONE"
-      | "SENT"
-      | "DELIVERED"
-      | "NOT_DELIVERED"
-      | "ERROR";
+      "CREATED" | "READY_FOR_EXECUTION" | "IN_PROGRESS" | "DONE" | "SENT" | "DELIVERED" | "NOT_DELIVERED" | "ERROR";
     /** Дата создания запроса на фото документы */
     create_date?: string;
   }[];
@@ -895,42 +888,44 @@ export type CalculatorByTariffAndServices = {
     /** Признак успешности расчета по тарифу */
     status: string;
     /** Результат расчета или ошибка расчета по тарифу */
-    result: {
-      /** Стоимость доставки */
-      delivery_sum: number;
-      /** Минимальный срок доставки (раб. дни) */
-      period_min: number;
-      /** Максимальный срок доставки (раб. дни) */
-      period_max: number;
-      /** Минимальный срок доставки (календарные дни) */
-      calendar_min?: number;
-      /** Максимальный срок доставки (календарные дни) */
-      calendar_max?: number;
-      /** Прогнозируемый диапазон дат доставки */
-      delivery_date_range?: {
-        /** Минимальная дата доставки (yyyy-MM-dd) */
-        min: string;
-        /** Максимальная дата доставки (yyyy-MM-dd) */
-        max: string;
-      };
-      /** Расчетный вес (гр) */
-      weight_calc: number;
-      /** Детализация стоимости услуг */
-      services?: Service[];
-      /** Итоговая стоимость */
-      total_sum: number;
-      /** Валюта расчета */
-      currency?: string;
-      /** Ошибки расчета */
-      errors?: Error[];
-    } | {
-      /** Код ошибки */
-      code: string;
-      /** Дополнительный код ошибки */
-      additional_code?: string;
-      /** Описание ошибки */
-      message: string;
-    };
+    result:
+      | {
+          /** Стоимость доставки */
+          delivery_sum: number;
+          /** Минимальный срок доставки (раб. дни) */
+          period_min: number;
+          /** Максимальный срок доставки (раб. дни) */
+          period_max: number;
+          /** Минимальный срок доставки (календарные дни) */
+          calendar_min?: number;
+          /** Максимальный срок доставки (календарные дни) */
+          calendar_max?: number;
+          /** Прогнозируемый диапазон дат доставки */
+          delivery_date_range?: {
+            /** Минимальная дата доставки (yyyy-MM-dd) */
+            min: string;
+            /** Максимальная дата доставки (yyyy-MM-dd) */
+            max: string;
+          };
+          /** Расчетный вес (гр) */
+          weight_calc: number;
+          /** Детализация стоимости услуг */
+          services?: Service[];
+          /** Итоговая стоимость */
+          total_sum: number;
+          /** Валюта расчета */
+          currency?: string;
+          /** Ошибки расчета */
+          errors?: Error[];
+        }
+      | {
+          /** Код ошибки */
+          code: string;
+          /** Дополнительный код ошибки */
+          additional_code?: string;
+          /** Описание ошибки */
+          message: string;
+        };
   }[];
   /** Ошибки */
   errors?: Error[];

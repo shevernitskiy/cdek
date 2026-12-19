@@ -68,13 +68,7 @@ const pakcage = {
       default: "./mod.js",
     },
   },
-  keywords: [
-    "cdek",
-    "api",
-    "client",
-    "library",
-    "wrapper",
-  ],
+  keywords: ["cdek", "api", "client", "library", "wrapper"],
 };
 writeFileSync("./npm/package.json", JSON.stringify(pakcage, null, 2) + "\n");
 

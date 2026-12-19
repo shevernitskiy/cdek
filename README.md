@@ -77,13 +77,15 @@ const order = await client.addOrder({
     phones: [{ number: "+79123456789" }],
   },
   to_location: { code: 44 },
-  packages: [{
-    number: "PKG-001",
-    weight: 1000,
-    length: 20,
-    width: 15,
-    height: 10,
-  }],
+  packages: [
+    {
+      number: "PKG-001",
+      weight: 1000,
+      length: 20,
+      width: 15,
+      height: 10,
+    },
+  ],
 });
 
 // Get order by UUID
@@ -189,7 +191,7 @@ const client = new Cdek({
       // Authentication issues
       console.log("Auth failed, refreshing token...");
     }
-  }
+  },
 });
 
 // The on_error callback will be triggered for any API call that fails
@@ -260,21 +262,25 @@ const order = await client.addOrder({
   services: [
     { code: "CASH_ON_DELIVERY", parameter: "5000" }, // COD 5000 RUB
   ],
-  packages: [{
-    number: "BOX-001",
-    weight: 2000,
-    length: 30,
-    width: 20,
-    height: 15,
-    items: [{
-      name: "Телефон",
-      ware_key: "PHONE-001",
-      payment: { value: 25000 },
-      cost: 25000,
-      amount: 1,
-      weight: 200,
-    }],
-  }],
+  packages: [
+    {
+      number: "BOX-001",
+      weight: 2000,
+      length: 30,
+      width: 20,
+      height: 15,
+      items: [
+        {
+          name: "Телефон",
+          ware_key: "PHONE-001",
+          payment: { value: 25000 },
+          cost: 25000,
+          amount: 1,
+          weight: 200,
+        },
+      ],
+    },
+  ],
 });
 
 console.log("Order created:", order.uuid);
@@ -355,4 +361,3 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - [GitHub Repository](https://github.com/shevernitskiy/cdek)
 - [NPM Package](https://www.npmjs.com/package/cdek)
 - [JSR Package](https://jsr.io/@shevernitskiy/cdek)
-

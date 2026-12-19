@@ -9,8 +9,8 @@ const client = new Cdek({
 });
 try {
   const data = await client.calculatorCustoms({
-    "weight": 100000,
-    "cost": 5000000,
+    weight: 100000,
+    cost: 5000000,
   });
   console.log(data);
 
@@ -25,10 +25,12 @@ try {
     to_location: {
       code: 44,
     },
-    services: [{
-      code: "CARTON_BOX_XS",
-      parameter: "2",
-    }],
+    services: [
+      {
+        code: "CARTON_BOX_XS",
+        parameter: "2",
+      },
+    ],
     packages: [
       {
         height: 10,

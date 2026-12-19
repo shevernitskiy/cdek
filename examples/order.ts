@@ -19,19 +19,23 @@ try {
       company: "Pogoda",
       name: "Петров Петр",
       email: "react@cdek.ru",
-      phones: [{
-        number: "+79134637228",
-        additional: "1234",
-      }],
+      phones: [
+        {
+          number: "+79134637228",
+          additional: "1234",
+        },
+      ],
     },
     recipient: {
       company: "NUMM",
       name: "Константинов Константин",
       email: "pochta@gmail.com",
-      phones: [{
-        number: "+79134635628",
-        additional: "123",
-      }],
+      phones: [
+        {
+          number: "+79134635628",
+          additional: "123",
+        },
+      ],
     },
     to_location: {
       code: 137,
@@ -39,31 +43,36 @@ try {
     from_location: {
       address: "Новосибирск, Большевистская 101",
     },
-    services: [{
-      code: "DANGER_CARGO",
-    }, {
-      code: "PACKAGE_1",
-      parameter: "1",
-    }],
-    packages: [{
-      number: "bar-666",
-      height: 20,
-      length: 20,
-      weight: 4000,
-      width: 20,
-      items: [
-        {
-          name: "Товар",
-          ware_key: "00055",
-          payment: {
-            value: 3000,
+    services: [
+      {
+        code: "DANGER_CARGO",
+      },
+      {
+        code: "PACKAGE_1",
+        parameter: "1",
+      },
+    ],
+    packages: [
+      {
+        number: "bar-666",
+        height: 20,
+        length: 20,
+        weight: 4000,
+        width: 20,
+        items: [
+          {
+            name: "Товар",
+            ware_key: "00055",
+            payment: {
+              value: 3000,
+            },
+            cost: 300,
+            amount: 1,
+            weight: 700,
           },
-          cost: 300,
-          amount: 1,
-          weight: 700,
-        },
-      ],
-    }],
+        ],
+      },
+    ],
   });
   console.log(data2);
 } catch (err) {

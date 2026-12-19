@@ -276,10 +276,7 @@ export type UpdateOrderModified = UpdateBase & {
   /** Атрибуты события изменения заказа */
   attributes: {
     /** Тип изменения заказа */
-    modification_type:
-      | "PLANED_DELIVERY_DATE_CHANGED"
-      | "DELIVERY_SUM_CHANGED"
-      | "DELIVERY_MODE_CHANGED";
+    modification_type: "PLANED_DELIVERY_DATE_CHANGED" | "DELIVERY_SUM_CHANGED" | "DELIVERY_MODE_CHANGED";
     /** Новое значение */
     new_value: {
       /** Тип нового значения (DATE, FLOAT, INTEGER) */
