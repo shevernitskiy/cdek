@@ -10,3 +10,6 @@ semi = true
 singleQuote = false
 sortImports = true
 sortPackageJson = true
+
+[lint.rules]
+"@typescript-eslint/no-explicit-any" = "off"
