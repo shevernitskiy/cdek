@@ -1,8 +1,19 @@
 {
-  "name": "@shevernitskiy/cdek",
+  "name": "cdek",
   "version": "3.0.0",
   "private": true,
   "description": "CDEK API client",
+  "keywords": [
+    "api",
+    "cdek",
+    "client",
+    "library",
+    "wrapper"
+  ],
+  "homepage": "https://github.com/shevernitskiy/cdek#readme",
+  "bugs": {
+    "url": "https://github.com/shevernitskiy/cdek/issues"
+  },
   "license": "MIT",
   "author": "shevernitskiy",
   "repository": {
@@ -10,6 +21,7 @@
     "url": "https://github.com/shevernitskiy/cdek"
   },
   "type": "module",
+  "sideEffects": false,
   "scripts": {
     "start": "bun run ./run.ts",
     "dev": "bun --watch ./run.ts",
@@ -22,8 +34,10 @@
   },
   "devDependencies": {
     "@types/bun": "^1.4.3",
-    "@types/node": "^26.6.5",
-    "typescript": "^5.9.0"
+    "@types/node": "^26.6.5"
   },
-  "packageManager": "bun@1.4.3"
+  "engines": {
+    "node": ">= 18"
+  },
+  "packageManager": "bun@1.5.0"
 }

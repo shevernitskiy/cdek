@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/cdek?logo=npm&style=flat&labelColor=000)](https://www.npmjs.com/package/cdek)
 [![JSR](https://jsr.io/badges/@shevernitskiy/cdek)](https://jsr.io/@shevernitskiy/cdek)
-![bun](https://img.shields.io/badge/bun-1.4.3-black?style=flat&logo=bun&logoColor=white)
+![bun](https://img.shields.io/badge/bun-1.5.0-black?style=flat&logo=bun&logoColor=white)
 ![dependencies](https://img.shields.io/badge/dependencies-0-green?style=flat&labelColor=000)
 [![license](https://img.shields.io/github/license/shevernitskiy/amo?style=flat&labelColor=000)](https://github.com/shevernitskiy/cdek/blob/main/LICENSE)
 
